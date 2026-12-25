@@ -16,6 +16,14 @@
 - **Flexible views:** Switch easily between Agenda, Month, 3-Day, Week, and Day views.
 - **Native Sailfish sync:** Works with the Google Calendar and CalDAV accounts already configured in Sailfish OS.
 - **Lightweight by design:** Pure QML/Silica UI with a tiny on-demand Python helper — no heavy background services.
+- **Unified Sailfish OS Settings (`Settings → System → TechApps`):** Integrates directly into Sailfish OS System Settings via the shared pluggable **TechApps** hub.
+
+### Unified Sailfish OS Settings (`Settings → System → TechApps`)
+
+Instead of adding separate settings entries for every app, all applications in the Tech suite share one native **Settings → System → TechApps** hub with a custom Ambience-adaptive Silica microchip icon.
+
+- **Installed automatically with any Tech app:** Regardless of which Tech suite app a user installs first (**Tech-Calendar**, **Tech-Web**, **Tech-Music**, or future apps), the shared **TechApps** hub is deployed automatically into Sailfish OS (with version-safe protection so an older package never downgrades a newer hub).
+- **Drop-in plug-in architecture:** Each Tech app registers its own manifest and dedicated settings page in `/usr/share/techapps-settings/apps.d/`. As additional Tech apps are installed, they automatically plug into the same **TechApps** hub with their own dedicated tab — for Tech-Calendar, giving quick access to default view, first day of week, 24-hour clock, week numbers, default reminders, and Stable/Alpha update channel.
 
 ### Release channels
 - **Stable (`Tech-Calendar`)** — Only tested, verified releases land here.
