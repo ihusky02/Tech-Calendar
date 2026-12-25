@@ -1,6 +1,6 @@
 Name:       harbour-tech-calendar
 Summary:    Native modern Sailfish OS calendar application
-Version:    0.1.1
+Version:    0.1.2
 Release:    1
 License:    GPL-3.0-or-later
 URL:        https://github.com/ihusky02/Tech-Calendar
@@ -37,6 +37,7 @@ mkdir -p %{buildroot}%{_sysconfdir}/sailjail/permissions
 
 cp -a qml/* %{buildroot}%{_datadir}/%{name}/qml/
 cp -a python/* %{buildroot}%{_datadir}/%{name}/python/
+cp -a techapps-settings %{buildroot}%{_datadir}/%{name}/techapps-settings
 cp -a VERSION %{buildroot}%{_datadir}/%{name}/VERSION
 install -m 0644 %{name}.desktop %{buildroot}%{_datadir}/applications/%{name}.desktop
 install -m 0644 sailjail/TechSuite.permission %{buildroot}%{_sysconfdir}/sailjail/permissions/TechSuite.permission
@@ -54,3 +55,8 @@ done
 %{_datadir}/dbus-1/services/org.techsuite.Calendar.service
 %{_sysconfdir}/sailjail/permissions/TechSuite.permission
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
+
+%post
+if [ -f %{_datadir}/%{name}/techapps-settings/install-techapps-hub.sh ]; then
+    sh %{_datadir}/%{name}/techapps-settings/install-techapps-hub.sh %{_datadir}/%{name}/techapps-settings || true
+fi

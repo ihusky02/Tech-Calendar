@@ -1,0 +1,11 @@
+{
+    "id": "tech-calendar",
+    "order": 30,
+    "name": "Tech-Calendar",
+    "package": "harbour-tech-calendar",
+    "accent": "#38d9a9",
+    "page": "TechCalendarSettingsPage.qml",
+    "helper": "techcalendar_settings_helper",
+    "summary_fn": "get_summary",
+    "defaultSummary": "Native Sailfish OS Calendar"
+}
