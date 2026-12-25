@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=org.techsuite.Calendar
+Exec=/usr/bin/sailjail -p harbour-tech-calendar.desktop -- /usr/bin/sailfish-qml harbour-tech-calendar
