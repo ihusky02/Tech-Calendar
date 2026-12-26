@@ -9,6 +9,8 @@ import "cover"
 ApplicationWindow {
     id: appWindow
 
+    // Immutable Tech Suite package identifier — DO NOT CHANGE across releases
+    readonly property string techAppId: "tech.calendar.com.pl"
     property string appVersion: "0.1.1"
     property string uiLang: I18n.detectLang(Qt.locale().name)
 
@@ -112,7 +114,7 @@ ApplicationWindow {
 
     function formatDraftSource(sourceApp, sourceLabel) {
         var appKey = "draft_source_external"
-        if (sourceApp === "fishmessage") appKey = "draft_source_fishmessage"
+        if (sourceApp === "tech-message" || sourceApp === "fishmessage") appKey = "draft_source_fishmessage"
         else if (sourceApp === "tech-web") appKey = "draft_source_techweb"
         else if (sourceApp === "tech-mail") appKey = "draft_source_techmail"
         else if (sourceApp === "ics") appKey = "draft_source_ics"

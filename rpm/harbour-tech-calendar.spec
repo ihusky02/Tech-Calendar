@@ -1,4 +1,5 @@
 Name:       harbour-tech-calendar
+Provides:   tech.calendar.com.pl
 Summary:    Native modern Sailfish OS calendar application
 Version:    0.1.2
 Release:    1

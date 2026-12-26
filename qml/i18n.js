@@ -96,7 +96,7 @@ var STRINGS = {
         events_count: "{count} event(s)",
         draft_from_app: "Draft from {source}",
         draft_review_hint: "Review details before creating this event.",
-        draft_source_fishmessage: "FishMessage",
+        draft_source_fishmessage: "Tech-Message",
         draft_source_techweb: "Tech-Web",
         draft_source_techmail: "Tech-Mail",
         draft_source_ics: "iCalendar (.ics)",
@@ -106,7 +106,7 @@ var STRINGS = {
         ics_multi_event_note: "Loaded first of {count} events from .ics file.",
         quick_actions: "Quick actions",
         open_link_techweb: "Open link in Tech-Web",
-        message_fishmessage: "Message in FishMessage"
+        message_fishmessage: "Message in Tech-Message"
     },
     pl: {
         app_name: "Tech-Calendar",
@@ -203,7 +203,7 @@ var STRINGS = {
         events_count: "Wydarzenia: {count}",
         draft_from_app: "Szkic z: {source}",
         draft_review_hint: "Sprawdź szczegóły przed utworzeniem wydarzenia.",
-        draft_source_fishmessage: "FishMessage",
+        draft_source_fishmessage: "Tech-Message",
         draft_source_techweb: "Tech-Web",
         draft_source_techmail: "Tech-Mail",
         draft_source_ics: "iCalendar (.ics)",
@@ -213,7 +213,7 @@ var STRINGS = {
         ics_multi_event_note: "Wczytano pierwsze z {count} wydarzeń z pliku .ics.",
         quick_actions: "Szybkie akcje",
         open_link_techweb: "Otwórz link w Tech-Web",
-        message_fishmessage: "Napisz w FishMessage"
+        message_fishmessage: "Napisz w Tech-Message"
     }
 };
 

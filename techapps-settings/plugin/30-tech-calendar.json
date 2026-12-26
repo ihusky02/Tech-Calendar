@@ -1,5 +1,6 @@
 {
     "id": "tech-calendar",
+    "appId": "tech.calendar.com.pl",
     "order": 30,
     "name": "Tech-Calendar",
     "package": "harbour-tech-calendar",

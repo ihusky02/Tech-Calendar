@@ -6,6 +6,8 @@ Icon=harbour-tech-calendar
 Exec=sailfish-qml harbour-tech-calendar
 Categories=Office;Calendar;
 MimeType=text/calendar;x-scheme-handler/tech-calendar;
+# Immutable Tech Suite package identifier (do not change)
+X-TechSuite-AppId=tech.calendar.com.pl
 
 [X-Sailjail]
 Permissions=Calendar;Synchronization;Accounts;Contacts;Ambience;UserDirs;Documents;Downloads;Internet;TechSuite

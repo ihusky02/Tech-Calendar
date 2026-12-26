@@ -36,6 +36,8 @@ try:
 except ImportError:
     pyotherside = None
 
+# Immutable Tech Suite package identifier — DO NOT CHANGE across releases
+TECH_APP_ID = "tech.calendar.com.pl"
 APP_NAME = "harbour-tech-calendar"
 GITHUB_REPO_STABLE = "ihusky02/Tech-Calendar"
 GITHUB_REPO_ALPHA = "ihusky02/Tech-Calendar-alpha"
@@ -57,7 +59,7 @@ SYS_APP_DIR = Path("/usr/share") / APP_NAME
 # TechSuite Universal Intent (v1) & iCalendar (.ics) constants
 INTENT_VERSION = 1
 INTENT_ACTION_DRAFT_EVENT = "calendar.draft_event"
-ALLOWED_SOURCE_APPS = ("fishmessage", "tech-web", "tech-mail", "ics", "external")
+ALLOWED_SOURCE_APPS = ("tech-message", "fishmessage", "tech-web", "tech-mail", "ics", "external")
 MAX_DRAFT_PAYLOAD_BYTES = 32768
 MAX_ICS_BYTES = 524288
 INBOX_DIR = Path.home() / "Documents" / ".techsuite"
@@ -546,9 +548,9 @@ def _normalize_source_app(val: Any) -> str:
     s = _sanitize_single_line(val, 40).lower()
     if s in ALLOWED_SOURCE_APPS:
         return s
-    if "fish" in s or "sms" in s or "message" in s:
-        return "fishmessage"
-    if "web" in s or "browser" in s:
+    if s == "tech.message.com.pl" or "fish" in s or "sms" in s or "message" in s:
+        return "tech-message"
+    if s == "tech.web.com.pl" or "web" in s or "browser" in s:
         return "tech-web"
     if "mail" in s:
         return "tech-mail"
